@@ -277,6 +277,8 @@ export interface ProjectItem {
   name: string;
   slug: string;
   url?: string;
+  githubUrl?: string;
+  description?: string;
 }
 
 export const projectsList: ProjectItem[] = [
@@ -286,7 +288,14 @@ export const projectsList: ProjectItem[] = [
     slug: 'upload-foto-properti',
     url: 'https://photo-upload-ivory.vercel.app/' 
   },
-  { id: 'projek-2', name: 'Projek 2', slug: 'projek-2', url: 'https://dparagon.com' },
+  { 
+    id: 'projek-2', 
+    name: 'Multi Link Contact', 
+    slug: 'multi-link-contact',
+    url: 'https://multi-link-contact-pi.vercel.app/',
+    githubUrl: 'https://github.com/nopevbf/multi-link-contact',
+    description: 'Dashboard Mitra - Manajemen Kontak Properti spesifik per properti dan penetapan posisi independen per seksi.'
+  },
   { id: 'projek-3', name: 'Projek 3', slug: 'projek-3', url: 'https://dparagon.com' },
   { id: 'projek-4', name: 'Projek 4', slug: 'projek-4', url: 'https://dparagon.com' },
   { id: 'projek-5', name: 'Projek 5', slug: 'projek-5', url: 'https://dparagon.com' },
