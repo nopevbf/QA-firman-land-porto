@@ -296,7 +296,12 @@ export const projectsList: ProjectItem[] = [
     githubUrl: 'https://github.com/nopevbf/multi-link-contact',
     description: 'Dashboard Mitra - Manajemen Kontak Properti spesifik per properti dan penetapan posisi independen per seksi.'
   },
-  { id: 'projek-3', name: 'Projek 3', slug: 'projek-3', url: 'https://dparagon.com' },
+  {
+    id: 'projek-3',
+    name: 'Kalender Okupansi',
+    slug: 'kalender-okupansi',
+    url: 'https://kalender-okupansi-qru1.vercel.app/'
+  },
   { id: 'projek-4', name: 'Projek 4', slug: 'projek-4', url: 'https://dparagon.com' },
   { id: 'projek-5', name: 'Projek 5', slug: 'projek-5', url: 'https://dparagon.com' },
 ];
